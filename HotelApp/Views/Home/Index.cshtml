@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+<div class="home-container text-center">
+
+    <h1 class="home-title">HotelApp</h1>
+
+    <p class="home-subtitle">
+        Sistema de gestión de clientes, habitaciones y reservas
+    </p>
+
+    @if (User.Identity.IsAuthenticated)
+    {
+        <p class="home-user mt-4">
+            Bienvenido, <strong>@User.Identity.Name</strong>
+        </p>
+    }
+    else
+    {
+        <p class="home-subtitle mt-4">
+            Accede desde el menú superior para comenzar
+        </p>
+    }
+
+</div>

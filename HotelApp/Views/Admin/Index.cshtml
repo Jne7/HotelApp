@@ -1,0 +1,49 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="card-custom">
+
+    <h2 class="mb-4">Panel de Administración</h2>
+
+    <div class="row">
+
+        <div class="col-md-3">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-body">
+                    <h5>Clientes</h5>
+                    <h2>@ViewBag.TotalClientes</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-body">
+                    <h5>Habitaciones</h5>
+                    <h2>@ViewBag.TotalHabitaciones</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-warning mb-3">
+                <div class="card-body">
+                    <h5>Reservas</h5>
+                    <h2>@ViewBag.TotalReservas</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-dark mb-3">
+                <div class="card-body">
+                    <h5>Activas</h5>
+                    <h2>@ViewBag.ReservasActivas</h2>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
